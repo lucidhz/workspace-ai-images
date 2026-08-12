@@ -3,7 +3,7 @@
 This Image contains a Kasm workspace for NVIDIA CUDA accelerated AI development.
 
 It includes:
-* Standard Kasm Desktop Workspaces for Ubuntu 24.04 (Noble)
+* Standard Kasm Desktop Workspaces for Ubuntu 22.04 (Jammy)
 * [NVIDIA CUDA Toolkit](https://developer.nvidia.com/cuda-toolkit)
 * [pyenv](https://github.com/pyenv/pyenv/tree/master) for Python version management
 
@@ -23,7 +23,7 @@ mkdir -p /var/spool/python_versions
 chown kasm:kasm /var/spool/python_versions
 PYTHON_VERSION="3.13"
 EXTRA_PACKAGES="jupyterlab wandb pandas tensorboard numpy tensorflow[and-cuda]"
-IMAGE="kasmweb/ubuntu-jammy-nvidia-private"
+IMAGE="kasmweb/ubuntu-jammy-nvidia"
 docker run --rm -it \
        --user=root \
        --entrypoint /bin/bash \
